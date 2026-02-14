@@ -1,0 +1,498 @@
+{
+  "products": {
+    "all": {
+      "plant": {
+        "flowering": {
+          "FCPS00000": {
+            "description": "The plant has flowers in a pin-wheel shape. Crape Jasmine is one of the most common garden flowers found throughout peninsular India. ",
+            "id": "FCPS00000",
+            "name": "Crepe Jasmine",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "acquatic",
+              "decorative",
+              "creeper",
+              "bonsai"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://gardeningsolutions.ifas.ufl.edu/images/plants/flowers/crepe_jasmine_gcrec.jpg",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00001": {
+            "description": "Jasminum sambac is an evergreen vine or shrub. The flowers bloom throughout the year. This plant is grown as an ornamental plant and for its strongly scented flowers.",
+            "id": "FCPS00001",
+            "name": "Arabian Jasmine",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "decorative",
+              "pots"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV0BhKMsZ_nYw55zgN5q_nMRCJiICskd-zdK4kdkgwbCM03g4rO4y41IJYOVa7u1BAFTrVwLAO0bLKwSyJJA59wg",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00002": {
+            "description": "Hibiscus are easy to grow. They grow well in any kind of soil. With their variety of colors and shapes, they make a great addition to your garden. They need bright light for good growth.",
+            "id": "FCPS00002",
+            "name": "Hibiscus",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "decorative",
+              "pots"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-RED",
+                "image": "https://cdn.shopify.com/s/files/1/0489/5922/6015/files/7_a66bff9e-0900-41a5-8edc-c7104268462b_480x480.jpg?v=1670237375",
+                "name": "RED",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://cdn.shopify.com/s/files/1/0489/5922/6015/files/7_a66bff9e-0900-41a5-8edc-c7104268462b_480x480.jpg?v=1670237375",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-PNK",
+                "image": "https://cdn.shopify.com/s/files/1/0489/5922/6015/files/7_a66bff9e-0900-41a5-8edc-c7104268462b_480x480.jpg?v=1670237375",
+                "name": "PINK",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00003": {
+            "description": "Night jasmine is a hardy climber. The flowers of this plant open at night exuding strong perfume.It thrives in warm weather and needs bright light. It prefers rich, fertile soils but will tolerate poor ones if it gets enough water. Night queen is easy to grow and care for.",
+            "id": "FCPS00003",
+            "name": "Night Jasmine",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "decorative",
+              "pots"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://nurserylive.com/cdn/shop/products/nurserylive-raat-ki-rani-raat-rani-night-blooming-jasmine-plant-1_466x466.jpg?v=1634227210",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00004": {
+            "description": "Lotus is the symbol of purity. This flower can be a focal pointing any garden. ",
+            "id": "FCPS00004",
+            "name": "Lotus",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "acquatic",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-PNK",
+                "image": "https://m.media-amazon.com/images/I/61xtSilwdmL.jpg",
+                "name": "PINK",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://m.media-amazon.com/images/I/61xtSilwdmL.jpg",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00005": {
+            "description": "Oleander comes in different  hues of yellow, peach, salmon, pink, and burgundy red. Oleander flowers profusely in spring and summer.",
+            "id": "FCPS00005",
+            "name": "Oleander",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "decorative",
+              "pots"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-BPK",
+                "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe1rFwXHUx30CALtfM8IG9dTB3wajwxTdlyGl7IzYQAAW_VhEJwkBWAnbdccPNo-aMIRwe7ZocELsoPtr-gu_tcw",
+                "name": "BABY PINK",
+                "price": "",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00006": {
+            "description": "Chrysanthemum plants need plenty of sunlight to grow well. They come in different colors. Water them regularly, and they add beautiful color and fragrance. ",
+            "id": "FCPS00006",
+            "name": "Chrysanthemums",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://nurserylive.com/cdn/shop/products/nurserylive-g-plants-shevanti-chrysanthemum-white-plant_f8133a3c-43a6-4745-a22f-cd42e7e7a147-317250.jpg?v=1679751739",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-RED",
+                "image": "https://nurserylive.com/cdn/shop/products/nurserylive-g-plants-shevanti-chrysanthemum-white-plant_f8133a3c-43a6-4745-a22f-cd42e7e7a147-317250.jpg?v=1679751739",
+                "name": "RED",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-PNK",
+                "image": "https://nurserylive.com/cdn/shop/products/nurserylive-g-plants-shevanti-chrysanthemum-white-plant_f8133a3c-43a6-4745-a22f-cd42e7e7a147-317250.jpg?v=1679751739",
+                "name": "PINK",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-YEL",
+                "image": "https://nurserylive.com/cdn/shop/products/nurserylive-g-plants-shevanti-chrysanthemum-white-plant_f8133a3c-43a6-4745-a22f-cd42e7e7a147-317250.jpg?v=1679751739",
+                "name": "YELLOW",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00007": {
+            "description": "A deciduous shrub or a small tree famous for its fragrant flowers. They are easily propagated by stem cuttings. It is grown for its ornamental value.",
+            "id": "FCPS00007",
+            "name": " Plumeria ",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://earthone.io/_next/image?url=https%3A%2F%2Fbs.plantnet.org%2Fimage%2Fo%2Fc78bdc98f882776ae947cd22d4d4136a634a734f&w=3840&q=75",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-PNK",
+                "image": "https://earthone.io/_next/image?url=https%3A%2F%2Fbs.plantnet.org%2Fimage%2Fo%2Fc78bdc98f882776ae947cd22d4d4136a634a734f&w=3840&q=75",
+                "name": "PINK",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00008": {
+            "description": "Blue Butterfly Pea belongs to the leguminous plant family Fabaceae. It has a creamy white-colored center. Butterfly pea flower is a common ingredient in many herbal teas.",
+            "id": "FCPS00008",
+            "name": "Butterfly pea plant",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-BLU",
+                "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvpsRjwTF9WMh0vaMpFeAGwmZ6IX6BGXGdFAntF6EbXnyf7ZHV9Ss0fHuX637LrRkJqtG2aCLSNm07AfLl8DQFNg",
+                "name": "BLUE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00009": {
+            "description": "Marigolds are beautiful flowers that come in various colors. They are also known to have medicinal properties. What makes them unique is their ability to attract pollinators, such as bees.",
+            "id": "FCPS00009",
+            "name": "Marigold",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-YEL",
+                "image": "https://cdn.shopify.com/s/files/1/0489/5922/6015/files/8_6f64599c-8274-434c-b8f0-4285414b59ea_480x480.jpg?v=1670237402",
+                "name": "YELLOW",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-RED",
+                "image": "https://cdn.shopify.com/s/files/1/0489/5922/6015/files/8_6f64599c-8274-434c-b8f0-4285414b59ea_480x480.jpg?v=1670237402",
+                "name": "RED",
+                "price": "150",
+                "stock": true
+              },
+              {
+                "id": "PLT-MDM-ORG",
+                "image": "https://cdn.shopify.com/s/files/1/0489/5922/6015/files/8_6f64599c-8274-434c-b8f0-4285414b59ea_480x480.jpg?v=1670237402",
+                "name": "ORANGE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00010": {
+            "description": "Dahlias are popular herbaceous perennial plants. They come in a vivid range of colors and shapes. They are the most loved garden plants, as well as cut flowers.",
+            "id": "FCPS00010",
+            "name": "Dahlia",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "decorative",
+              "pots"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-PNK",
+                "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdrxN5R0-xG-QLaTtFRijEke_BVkqsVGhhGg&s",
+                "name": "PINK",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00011": {
+            "description": "Fox Brush Orchid is a dwarf orchid species. These flowers are fragrant and colorful, making great house plants and garden flowers. They have pendulous inflorescence.",
+            "id": "FCPS00011",
+            "name": "Fox Brush Orchid",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-VLT",
+                "image": "https://www.natureweb.net/resources/taxa/flowers/Fox%20Brush%20Orchid/IMG_5697.jpg",
+                "name": "VIOLET",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00012": {
+            "description": "Tuberose is a perennial plant with pure white waxy tubular flowers. Flowers emit a strong fragrance and are used in perfumery.",
+            "id": "FCPS00012",
+            "name": " Tuberose",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://m.media-amazon.com/images/I/61JOY+-KMhL.jpg",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00013": {
+            "description": "Parijata is a short tree, and its flowers are fragrant and blooms at night. The tree is sometimes called the \"tree of sorrow\", because the flowers lose their brightness during daytime.",
+            "id": "FCPS00013",
+            "name": " Parijata",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiI8lY6BbTMVLTD7LG5-iGyTBH-AFNCsyw_D2QBSBJABugjMwAL1Pyqg8GcJc-FYCJ6m4NOPPaJPphQx2cj783AUcbMXb5C5Hd1P3h9A",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00014": {
+            "description": "The plant is also called the queen of the night. The white flowers have a rich, floral scent. ",
+            "id": "FCPS00014",
+            "name": "Brahmakamala",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative",
+              "acquatic"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://rukminim2.flixcart.com/image/850/1000/l34ry4w0/plant-sapling/v/7/g/no-annual-yes-bramma-kamal-1-globalplants-original-imagebpzvfqzu3ux.jpeg?q=90&crop=false",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00015": {
+            "description": "This tropical plant has beautiful glossy green foliage and produces large white flowers that emit a strong smell while blooming. ",
+            "id": "FCPS00015",
+            "name": "Gardenia",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSDUzdkZIZpye7ER0IRy3naqHcN6I01cFsNJdXHAVMXodzP7pOgq6JXFP1NqI0o-OPnL-biz3R3WoKFILNmsXcrw",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00016": {
+            "description": "Four'O Clock is an ornamental perennial plant. Four o’clock flowers grow and bloom abundantly in the summer. The colorful trumpet-like flowers bloom in the late afternoon or early evening.",
+            "id": "FCPS00016",
+            "name": "Four'O Clock",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-PRP",
+                "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Gul-Abas-4-O%27clock_plant.JPG/250px-Gul-Abas-4-O%27clock_plant.JPG",
+                "name": "PURPLE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00017": {
+            "description": "It is also known as summer jasmine, poet's jasmine, white jasmine, and true jasmine. Common jasmine is a semi-evergreen vine. ",
+            "id": "FCPS00017",
+            "name": "Common Jasmine",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSayJVnoeTs5ppKDOtM9JOs47Ae3U8CC13ESOOE1OSL3cndq9fLxnWzqVKMxulZpQ_9d_XGWNxaHTiZ3HQ6Zn5dFQ",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00018": {
+            "description": "It is a climbing shrub. The white flowers have an intense fragrance. This plant can be a great addition to your garden as it attracts many birds and butterflies.",
+            "id": "FCPS00018",
+            "name": "Bread Flower",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://i0.wp.com/greencoverinitiative.com/wp-content/uploads/2021/03/vallaris-solanacea17-1.jpg?fit=600%2C600&ssl=1",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          },
+          "FCPS00019": {
+            "description": "It is a fast-growing, perennial herbaceous climber. These plants  have medicinal properties. The beautiful flowers attract butterflies, also.",
+            "id": "FCPS00019",
+            "name": "White Shankapushpi",
+            "parentCategory": "plant",
+            "subCategory": "flowering",
+            "tags": [
+              "flowering",
+              "pots",
+              "decorative",
+              "soil"
+            ],
+            "variations": [
+              {
+                "id": "PLT-MDM-WHT",
+                "image": "https://m.media-amazon.com/images/I/61MG3par5YL._AC_UF1000,1000_QL80_.jpg",
+                "name": "WHITE",
+                "price": "150",
+                "stock": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "id": 20
+  }
+}
